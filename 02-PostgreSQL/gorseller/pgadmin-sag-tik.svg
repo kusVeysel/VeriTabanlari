@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1210" height="790" viewBox="0 0 1210 790">
+<defs><linearGradient id="bgg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f4f6fb"/></linearGradient><linearGradient id="hdr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#172554"/><stop offset="1" stop-color="#2563eb"/></linearGradient><clipPath id="card"><rect x="0" y="0" width="1210" height="790" rx="20"/></clipPath><filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.14"/></filter><filter id="sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#0f172a" flood-opacity="0.18"/></filter><filter id="sh3" x="-10%" y="-15%" width="120%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.08"/></filter><marker id="ok" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M0,1 L9,5 L0,9 z" fill="#64748b"/></marker><marker id="okr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M0,1 L9,5 L0,9 z" fill="#db2777"/></marker><marker id="okb" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M0,1 L9,5 L0,9 z" fill="#2563eb"/></marker></defs>
+<rect x="0" y="0" width="1210" height="790" rx="20" fill="url(#bgg)"/>
+<g clip-path="url(#card)"><rect x="0" y="0" width="1210" height="100" fill="url(#hdr)"/><circle cx="1150" cy="-30" r="150" fill="#ffffff" opacity="0.07"/><circle cx="980" cy="140" r="110" fill="#ffffff" opacity="0.05"/></g>
+<text x="30" y="47" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">Sık kullanılan sağ tık menüleri</text>
+<text x="30" y="74" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#ffffff" opacity="0.88">Object Explorer&#x27;da bir tabloya veya veritabanına sağ tıklayınca açılır</text>
+<rect x="1068.0" y="36.0" width="112.0" height="28" rx="14" fill="#ffffff" opacity="0.18"/><text x="1124.0" y="54.6" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.2" fill="#ffffff" text-anchor="middle">POSTGRESQL</text>
+<rect x="0.5" y="0.5" width="1209" height="789" rx="20" fill="none" stroke="#e2e8f0"/>
+<g transform="translate(30,90)">
+<text x="30" y="66" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#26364a" font-weight="bold" text-anchor="start">1) Bir tabloya sağ tık</text>
+<rect x="30" y="78" width="240" height="130" rx="0" fill="#fff" stroke="#e2e8f0" stroke-width="1"/>
+<path d="M38,90 L46,90 L42,95 z" fill="#475569" stroke="none" stroke-width="1.5"/>
+<rect x="50" y="87" width="7" height="3" rx="1" fill="#e3b341" stroke="none" stroke-width="1"/>
+<rect x="50" y="89" width="15" height="11" rx="2" fill="#f2c94c" stroke="none" stroke-width="1"/>
+<text x="69" y="98" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1f2937" font-weight="normal" text-anchor="start">Tables (5)</text>
+<path d="M55,108 L60,112.5 L55,117 z" fill="#475569" stroke="none" stroke-width="1.5"/>
+<rect x="66" y="108" width="14" height="12" rx="0" fill="#fff" stroke="#1e3a8a" stroke-width="1"/>
+<rect x="66" y="108" width="14" height="3.5" rx="0" fill="#1e3a8a" stroke="none" stroke-width="1"/>
+<line x1="66" y1="115.5" x2="80" y2="115.5" stroke="#1e3a8a" stroke-width="0.8"/>
+<line x1="73" y1="111.5" x2="73" y2="120" stroke="#1e3a8a" stroke-width="0.8"/>
+<text x="85" y="119" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1f2937" font-weight="normal" text-anchor="start">kargo</text>
+<path d="M55,129 L60,133.5 L55,138 z" fill="#475569" stroke="none" stroke-width="1.5"/>
+<rect x="66" y="129" width="14" height="12" rx="0" fill="#fff" stroke="#1e3a8a" stroke-width="1"/>
+<rect x="66" y="129" width="14" height="3.5" rx="0" fill="#1e3a8a" stroke="none" stroke-width="1"/>
+<line x1="66" y1="136.5" x2="80" y2="136.5" stroke="#1e3a8a" stroke-width="0.8"/>
+<line x1="73" y1="132.5" x2="73" y2="141" stroke="#1e3a8a" stroke-width="0.8"/>
+<text x="85" y="140" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1f2937" font-weight="normal" text-anchor="start">kategoriler</text>
+<rect x="32" y="146" width="236" height="21" rx="0" fill="#cce4f7" stroke="none" stroke-width="1"/>
+<path d="M55,150 L60,154.5 L55,159 z" fill="#475569" stroke="none" stroke-width="1.5"/>
+<rect x="66" y="150" width="14" height="12" rx="0" fill="#fff" stroke="#1e3a8a" stroke-width="1"/>
+<rect x="66" y="150" width="14" height="3.5" rx="0" fill="#1e3a8a" stroke="none" stroke-width="1"/>
+<line x1="66" y1="157.5" x2="80" y2="157.5" stroke="#1e3a8a" stroke-width="0.8"/>
+<line x1="73" y1="153.5" x2="73" y2="162" stroke="#1e3a8a" stroke-width="0.8"/>
+<text x="85" y="161" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1f2937" font-weight="normal" text-anchor="start">urunler</text>
+<path d="M55,171 L60,175.5 L55,180 z" fill="#475569" stroke="none" stroke-width="1.5"/>
+<rect x="66" y="171" width="14" height="12" rx="0" fill="#fff" stroke="#1e3a8a" stroke-width="1"/>
+<rect x="66" y="171" width="14" height="3.5" rx="0" fill="#1e3a8a" stroke="none" stroke-width="1"/>
+<line x1="66" y1="178.5" x2="80" y2="178.5" stroke="#1e3a8a" stroke-width="0.8"/>
+<line x1="73" y1="174.5" x2="73" y2="183" stroke="#1e3a8a" stroke-width="0.8"/>
+<text x="85" y="182" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1f2937" font-weight="normal" text-anchor="start">personel</text>
+<path d="M55,192 L60,196.5 L55,201 z" fill="#475569" stroke="none" stroke-width="1.5"/>
+<rect x="66" y="192" width="14" height="12" rx="0" fill="#fff" stroke="#1e3a8a" stroke-width="1"/>
+<rect x="66" y="192" width="14" height="3.5" rx="0" fill="#1e3a8a" stroke="none" stroke-width="1"/>
+<line x1="66" y1="199.5" x2="80" y2="199.5" stroke="#1e3a8a" stroke-width="0.8"/>
+<line x1="73" y1="195.5" x2="73" y2="204" stroke="#1e3a8a" stroke-width="0.8"/>
+<text x="85" y="203" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1f2937" font-weight="normal" text-anchor="start">siparisler</text>
+<rect x="210" y="150" width="210" height="312" rx="8" fill="#fff" filter="url(#sh)"/>
+<rect x="210" y="150" width="210" height="312" rx="8" fill="#ffffff" stroke="#d5dbe4" stroke-width="1" filter="url(#sh3)"/>
+<text x="236" y="169.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1f2937" font-weight="normal" text-anchor="start">Refresh...</text>
+<text x="236" y="191.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1f2937" font-weight="normal" text-anchor="start">Count Rows</text>
+<text x="236" y="213.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1f2937" font-weight="normal" text-anchor="start">Create</text>
+<path d="M404,205 L409,209.0 L404,213" fill="none" stroke="#334155" stroke-width="1.3"/>
+<text x="236" y="235.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1f2937" font-weight="normal" text-anchor="start">Delete</text>
+<text x="236" y="257.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1f2937" font-weight="normal" text-anchor="start">Delete (Cascade)</text>
+<line x1="220" y1="268.5" x2="410" y2="268.5" stroke="#e5e7eb" stroke-width="1"/>
+<rect x="214" y="273" width="202" height="22" rx="5" fill="#dbeafe" stroke="none" stroke-width="1"/>
+<text x="236" y="288.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1f2937" font-weight="normal" text-anchor="start">Import/Export Data...</text>
+<text x="236" y="310.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1f2937" font-weight="normal" text-anchor="start">Maintenance...</text>
+<rect x="214" y="317" width="202" height="22" rx="5" fill="#dbeafe" stroke="none" stroke-width="1"/>
+<text x="236" y="332.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1f2937" font-weight="normal" text-anchor="start">Scripts</text>
+<path d="M404,324 L409,328.0 L404,332" fill="none" stroke="#334155" stroke-width="1.3"/>
+<text x="236" y="354.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1f2937" font-weight="normal" text-anchor="start">Truncate</text>
+<path d="M404,346 L409,350.0 L404,354" fill="none" stroke="#334155" stroke-width="1.3"/>
+<rect x="214" y="361" width="202" height="22" rx="5" fill="#dbeafe" stroke="none" stroke-width="1"/>
+<text x="236" y="376.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1f2937" font-weight="normal" text-anchor="start">View/Edit Data</text>
+<path d="M404,368 L409,372.0 L404,376" fill="none" stroke="#334155" stroke-width="1.3"/>
+<line x1="220" y1="387.5" x2="410" y2="387.5" stroke="#e5e7eb" stroke-width="1"/>
+<text x="236" y="407.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1f2937" font-weight="normal" text-anchor="start">ERD For Table</text>
+<rect x="214" y="414" width="202" height="22" rx="5" fill="#dbeafe" stroke="none" stroke-width="1"/>
+<text x="236" y="429.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1f2937" font-weight="normal" text-anchor="start">Query Tool</text>
+<text x="236" y="451.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1f2937" font-weight="normal" text-anchor="start">Properties...</text>
+<rect x="422" y="357" width="160" height="96" rx="8" fill="#fff" filter="url(#sh)"/>
+<rect x="422" y="357" width="160" height="96" rx="8" fill="#ffffff" stroke="#d5dbe4" stroke-width="1" filter="url(#sh3)"/>
+<rect x="426" y="361" width="152" height="22" rx="5" fill="#dbeafe" stroke="none" stroke-width="1"/>
+<text x="448" y="376.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1f2937" font-weight="normal" text-anchor="start">All Rows</text>
+<text x="448" y="398.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1f2937" font-weight="normal" text-anchor="start">First 100 Rows</text>
+<text x="448" y="420.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1f2937" font-weight="normal" text-anchor="start">Last 100 Rows</text>
+<text x="448" y="442.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1f2937" font-weight="normal" text-anchor="start">Filtered Rows...</text>
+<text x="640" y="66" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#26364a" font-weight="bold" text-anchor="start">2) Bir veritabanına sağ tık</text>
+<rect x="640" y="78" width="230" height="70" rx="0" fill="#fff" stroke="#e2e8f0" stroke-width="1"/>
+<path d="M648,90 L656,90 L652,95 z" fill="#475569" stroke="none" stroke-width="1.5"/>
+<rect x="660" y="87" width="7" height="3" rx="1" fill="#e3b341" stroke="none" stroke-width="1"/>
+<rect x="660" y="89" width="15" height="11" rx="2" fill="#f2c94c" stroke="none" stroke-width="1"/>
+<text x="679" y="98" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1f2937" font-weight="normal" text-anchor="start">Databases (2)</text>
+<rect x="642" y="104" width="226" height="21" rx="0" fill="#cce4f7" stroke="none" stroke-width="1"/>
+<path d="M665,108 L670,112.5 L665,117 z" fill="#475569" stroke="none" stroke-width="1.5"/>
+<rect x="677" y="109" width="12" height="10" rx="0" fill="#f59e0b" stroke="none" stroke-width="1"/>
+<ellipse cx="683.0" cy="119" rx="6.0" ry="2.5" fill="#f59e0b"/>
+<ellipse cx="683.0" cy="109" rx="6.0" ry="2.5" fill="#f7d08a" stroke="#f59e0b" stroke-width="0.8"/>
+<text x="695" y="119" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1f2937" font-weight="normal" text-anchor="start">magazadb</text>
+<path d="M665,129 L670,133.5 L665,138 z" fill="#475569" stroke="none" stroke-width="1.5"/>
+<rect x="677" y="130" width="12" height="10" rx="0" fill="#f59e0b" stroke="none" stroke-width="1"/>
+<ellipse cx="683.0" cy="140" rx="6.0" ry="2.5" fill="#f59e0b"/>
+<ellipse cx="683.0" cy="130" rx="6.0" ry="2.5" fill="#f7d08a" stroke="#f59e0b" stroke-width="0.8"/>
+<text x="695" y="140" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1f2937" font-weight="normal" text-anchor="start">postgres</text>
+<rect x="760" y="112" width="190" height="224" rx="8" fill="#fff" filter="url(#sh)"/>
+<rect x="760" y="112" width="190" height="224" rx="8" fill="#ffffff" stroke="#d5dbe4" stroke-width="1" filter="url(#sh3)"/>
+<text x="786" y="131.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1f2937" font-weight="normal" text-anchor="start">Refresh...</text>
+<text x="786" y="153.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1f2937" font-weight="normal" text-anchor="start">Create</text>
+<path d="M934,145 L939,149.0 L934,153" fill="none" stroke="#334155" stroke-width="1.3"/>
+<text x="786" y="175.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1f2937" font-weight="normal" text-anchor="start">Delete</text>
+<line x1="770" y1="186.5" x2="940" y2="186.5" stroke="#e5e7eb" stroke-width="1"/>
+<rect x="764" y="191" width="182" height="22" rx="5" fill="#dbeafe" stroke="none" stroke-width="1"/>
+<text x="786" y="206.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1f2937" font-weight="normal" text-anchor="start">Backup...</text>
+<rect x="764" y="213" width="182" height="22" rx="5" fill="#dbeafe" stroke="none" stroke-width="1"/>
+<text x="786" y="228.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1f2937" font-weight="normal" text-anchor="start">Restore...</text>
+<line x1="770" y1="239.5" x2="940" y2="239.5" stroke="#e5e7eb" stroke-width="1"/>
+<text x="786" y="259.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1f2937" font-weight="normal" text-anchor="start">ERD For Database</text>
+<rect x="764" y="266" width="182" height="22" rx="5" fill="#dbeafe" stroke="none" stroke-width="1"/>
+<text x="786" y="281.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1f2937" font-weight="normal" text-anchor="start">Query Tool</text>
+<rect x="764" y="288" width="182" height="22" rx="5" fill="#dbeafe" stroke="none" stroke-width="1"/>
+<text x="786" y="303.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1f2937" font-weight="normal" text-anchor="start">PSQL Tool</text>
+<text x="786" y="325.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1f2937" font-weight="normal" text-anchor="start">Properties...</text>
+<text x="30" y="500" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1f2937" font-weight="bold" text-anchor="start">Ne işe yarar?</text>
+<text x="30" y="528" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1e3a8a" font-weight="bold" text-anchor="start">View/Edit Data &gt; All Rows</text>
+<text x="270" y="528" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1f2937" font-weight="normal" text-anchor="start">Tablonun tüm satırlarını açar. Hücreye çift tıklayıp düzenleyebilirsin.</text>
+<text x="30" y="551" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1e3a8a" font-weight="bold" text-anchor="start">Scripts &gt; CREATE Script</text>
+<text x="270" y="551" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1f2937" font-weight="normal" text-anchor="start">Tablonun CREATE kodunu yeni bir Query Tool&#x27;da gösterir.</text>
+<text x="30" y="574" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1e3a8a" font-weight="bold" text-anchor="start">Import/Export Data...</text>
+<text x="270" y="574" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1f2937" font-weight="normal" text-anchor="start">Tabloya CSV dosyasından veri alır veya tabloyu CSV olarak verir.</text>
+<text x="30" y="597" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1e3a8a" font-weight="bold" text-anchor="start">Backup... / Restore...</text>
+<text x="270" y="597" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1f2937" font-weight="normal" text-anchor="start">Veritabanının yedeğini alır / yedekten geri yükler.</text>
+<text x="30" y="620" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1e3a8a" font-weight="bold" text-anchor="start">PSQL Tool</text>
+<text x="270" y="620" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#1f2937" font-weight="normal" text-anchor="start">pgAdmin içinde psql komut satırını açar.</text>
+<text x="30" y="655" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#64748b" font-weight="normal" text-anchor="start" font-style="italic">Not: pgAdmin sürümüne göre menülerdeki sıralama biraz farklı olabilir.</text>
+</g>
+</svg>

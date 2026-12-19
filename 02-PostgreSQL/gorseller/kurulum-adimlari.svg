@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1240" height="482" viewBox="0 0 1240 482">
+<defs><linearGradient id="bgg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f4f6fb"/></linearGradient><linearGradient id="hdr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#172554"/><stop offset="1" stop-color="#2563eb"/></linearGradient><clipPath id="card"><rect x="0" y="0" width="1240" height="482" rx="20"/></clipPath><filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.14"/></filter><filter id="sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#0f172a" flood-opacity="0.18"/></filter><filter id="sh3" x="-10%" y="-15%" width="120%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.08"/></filter><marker id="ok" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M0,1 L9,5 L0,9 z" fill="#64748b"/></marker><marker id="okr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M0,1 L9,5 L0,9 z" fill="#db2777"/></marker><marker id="okb" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M0,1 L9,5 L0,9 z" fill="#2563eb"/></marker></defs>
+<rect x="0" y="0" width="1240" height="482" rx="20" fill="url(#bgg)"/>
+<g clip-path="url(#card)"><rect x="0" y="0" width="1240" height="100" fill="url(#hdr)"/><circle cx="1180" cy="-30" r="150" fill="#ffffff" opacity="0.07"/><circle cx="1010" cy="140" r="110" fill="#ffffff" opacity="0.05"/></g>
+<text x="30" y="47" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">PostgreSQL kurulum adımları</text>
+<text x="30" y="74" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#ffffff" opacity="0.88">Windows için adım adım kurulum</text>
+<rect x="1098.0" y="36.0" width="112.0" height="28" rx="14" fill="#ffffff" opacity="0.18"/><text x="1154.0" y="54.6" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.2" fill="#ffffff" text-anchor="middle">POSTGRESQL</text>
+<rect x="0.5" y="0.5" width="1239" height="481" rx="20" fill="none" stroke="#e2e8f0"/>
+<g transform="translate(30,82)">
+<rect x="30" y="60" width="255" height="120" rx="14" fill="#fff" filter="url(#sh)"/>
+<rect x="30" y="60" width="255" height="120" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" filter="url(#sh3)"/>
+<rect x="30" y="60" width="5" height="120" rx="2.5" fill="#2563eb" stroke="none" stroke-width="1"/>
+<circle cx="60" cy="88" r="14" fill="#2563eb" stroke="none" stroke-width="1"/>
+<text x="60" y="93" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#fff" font-weight="700" text-anchor="middle">1</text>
+<text x="84" y="93" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1f2937" font-weight="700" text-anchor="start">İndir</text>
+<text x="48" y="126" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" font-weight="normal" text-anchor="start">postgresql.org &gt; Download &gt;</text>
+<text x="48" y="144" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" font-weight="normal" text-anchor="start">Windows. EDB kurulum dosyasını</text>
+<text x="48" y="162" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" font-weight="normal" text-anchor="start">indir.</text>
+<line x1="291" y1="120.0" x2="311" y2="120.0" stroke="#94a3b8" stroke-width="2" marker-end="url(#ok)"/>
+<rect x="319" y="60" width="255" height="120" rx="14" fill="#fff" filter="url(#sh)"/>
+<rect x="319" y="60" width="255" height="120" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" filter="url(#sh3)"/>
+<rect x="319" y="60" width="5" height="120" rx="2.5" fill="#2563eb" stroke="none" stroke-width="1"/>
+<circle cx="349" cy="88" r="14" fill="#2563eb" stroke="none" stroke-width="1"/>
+<text x="349" y="93" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#fff" font-weight="700" text-anchor="middle">2</text>
+<text x="373" y="93" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1f2937" font-weight="700" text-anchor="start">Bileşenler</text>
+<text x="337" y="126" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" font-weight="normal" text-anchor="start">PostgreSQL Server, pgAdmin 4 ve</text>
+<text x="337" y="144" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" font-weight="normal" text-anchor="start">Command Line Tools seçili kalsın.</text>
+<line x1="580" y1="120.0" x2="600" y2="120.0" stroke="#94a3b8" stroke-width="2" marker-end="url(#ok)"/>
+<rect x="608" y="60" width="255" height="120" rx="14" fill="#fff" filter="url(#sh)"/>
+<rect x="608" y="60" width="255" height="120" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" filter="url(#sh3)"/>
+<rect x="608" y="60" width="5" height="120" rx="2.5" fill="#2563eb" stroke="none" stroke-width="1"/>
+<circle cx="638" cy="88" r="14" fill="#2563eb" stroke="none" stroke-width="1"/>
+<text x="638" y="93" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#fff" font-weight="700" text-anchor="middle">3</text>
+<text x="662" y="93" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1f2937" font-weight="700" text-anchor="start">Klasörler</text>
+<text x="626" y="126" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" font-weight="normal" text-anchor="start">Kurulum ve Data Directory</text>
+<text x="626" y="144" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" font-weight="normal" text-anchor="start">klasörlerini değiştirme, Next&#x27;e</text>
+<text x="626" y="162" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" font-weight="normal" text-anchor="start">bas.</text>
+<line x1="869" y1="120.0" x2="889" y2="120.0" stroke="#94a3b8" stroke-width="2" marker-end="url(#ok)"/>
+<rect x="897" y="60" width="255" height="120" rx="14" fill="#fff" filter="url(#sh)"/>
+<rect x="897" y="60" width="255" height="120" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" filter="url(#sh3)"/>
+<rect x="897" y="60" width="5" height="120" rx="2.5" fill="#2563eb" stroke="none" stroke-width="1"/>
+<circle cx="927" cy="88" r="14" fill="#2563eb" stroke="none" stroke-width="1"/>
+<text x="927" y="93" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#fff" font-weight="700" text-anchor="middle">4</text>
+<text x="951" y="93" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1f2937" font-weight="700" text-anchor="start">Şifre</text>
+<text x="915" y="126" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" font-weight="normal" text-anchor="start">postgres kullanıcısının şifresini</text>
+<text x="915" y="144" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" font-weight="normal" text-anchor="start">belirle. Bu şifreyi UNUTMA.</text>
+<line x1="1024.5" y1="186" x2="1024.5" y2="222" stroke="#94a3b8" stroke-width="2" marker-end="url(#ok)"/>
+<rect x="897" y="230" width="255" height="120" rx="14" fill="#fff" filter="url(#sh)"/>
+<rect x="897" y="230" width="255" height="120" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" filter="url(#sh3)"/>
+<rect x="897" y="230" width="5" height="120" rx="2.5" fill="#2563eb" stroke="none" stroke-width="1"/>
+<circle cx="927" cy="258" r="14" fill="#2563eb" stroke="none" stroke-width="1"/>
+<text x="927" y="263" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#fff" font-weight="700" text-anchor="middle">5</text>
+<text x="951" y="263" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1f2937" font-weight="700" text-anchor="start">Port</text>
+<text x="915" y="296" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" font-weight="normal" text-anchor="start">5432 olarak bırak. Bu, sunucunun</text>
+<text x="915" y="314" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" font-weight="normal" text-anchor="start">kapı numarasıdır.</text>
+<line x1="891" y1="290.0" x2="871" y2="290.0" stroke="#94a3b8" stroke-width="2" marker-end="url(#ok)"/>
+<rect x="608" y="230" width="255" height="120" rx="14" fill="#fff" filter="url(#sh)"/>
+<rect x="608" y="230" width="255" height="120" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" filter="url(#sh3)"/>
+<rect x="608" y="230" width="5" height="120" rx="2.5" fill="#2563eb" stroke="none" stroke-width="1"/>
+<circle cx="638" cy="258" r="14" fill="#2563eb" stroke="none" stroke-width="1"/>
+<text x="638" y="263" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#fff" font-weight="700" text-anchor="middle">6</text>
+<text x="662" y="263" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1f2937" font-weight="700" text-anchor="start">Locale</text>
+<text x="626" y="296" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" font-weight="normal" text-anchor="start">Default locale kalabilir. Next &gt;</text>
+<text x="626" y="314" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" font-weight="normal" text-anchor="start">Next ile kurulumu başlat.</text>
+<line x1="602" y1="290.0" x2="582" y2="290.0" stroke="#94a3b8" stroke-width="2" marker-end="url(#ok)"/>
+<rect x="319" y="230" width="255" height="120" rx="14" fill="#fff" filter="url(#sh)"/>
+<rect x="319" y="230" width="255" height="120" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" filter="url(#sh3)"/>
+<rect x="319" y="230" width="5" height="120" rx="2.5" fill="#2563eb" stroke="none" stroke-width="1"/>
+<circle cx="349" cy="258" r="14" fill="#2563eb" stroke="none" stroke-width="1"/>
+<text x="349" y="263" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#fff" font-weight="700" text-anchor="middle">7</text>
+<text x="373" y="263" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1f2937" font-weight="700" text-anchor="start">Stack Builder</text>
+<text x="337" y="296" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" font-weight="normal" text-anchor="start">Kurulum sonunda Stack Builder</text>
+<text x="337" y="314" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" font-weight="normal" text-anchor="start">sorulur. İşareti kaldır, Finish&#x27;e</text>
+<text x="337" y="332" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" font-weight="normal" text-anchor="start">bas.</text>
+<line x1="313" y1="290.0" x2="293" y2="290.0" stroke="#94a3b8" stroke-width="2" marker-end="url(#ok)"/>
+<rect x="30" y="230" width="255" height="120" rx="14" fill="#fff" filter="url(#sh)"/>
+<rect x="30" y="230" width="255" height="120" rx="14" fill="#ffffff" stroke="#e5e7eb" stroke-width="1" filter="url(#sh3)"/>
+<rect x="30" y="230" width="5" height="120" rx="2.5" fill="#2563eb" stroke="none" stroke-width="1"/>
+<circle cx="60" cy="258" r="14" fill="#2563eb" stroke="none" stroke-width="1"/>
+<text x="60" y="263" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#fff" font-weight="700" text-anchor="middle">8</text>
+<text x="84" y="263" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1f2937" font-weight="700" text-anchor="start">pgAdmin 4&#x27;ü aç</text>
+<text x="48" y="296" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" font-weight="normal" text-anchor="start">Başlat menüsünden pgAdmin 4&#x27;ü aç.</text>
+<text x="48" y="314" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#475569" font-weight="normal" text-anchor="start">Sunucuya tıklayıp şifreni gir.</text>
+</g>
+</svg>
