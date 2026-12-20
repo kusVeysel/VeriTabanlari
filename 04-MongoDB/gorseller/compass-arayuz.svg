@@ -1,0 +1,213 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1260" height="1061" viewBox="0 0 1260 1061">
+<defs><linearGradient id="bgg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f4f6fb"/></linearGradient><linearGradient id="hdr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#001e2b"/><stop offset="1" stop-color="#00684a"/></linearGradient><clipPath id="card"><rect x="0" y="0" width="1260" height="1061" rx="20"/></clipPath><filter id="sh" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0f172a" flood-opacity="0.14"/></filter><filter id="sh2" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#0f172a" flood-opacity="0.18"/></filter><filter id="sh3" x="-10%" y="-15%" width="120%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#0f172a" flood-opacity="0.08"/></filter><marker id="ok" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M0,1 L9,5 L0,9 z" fill="#64748b"/></marker><marker id="okr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M0,1 L9,5 L0,9 z" fill="#7c3aed"/></marker><marker id="okb" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth"><path d="M0,1 L9,5 L0,9 z" fill="#00684a"/></marker></defs>
+<rect x="0" y="0" width="1260" height="1061" rx="20" fill="url(#bgg)"/>
+<g clip-path="url(#card)"><rect x="0" y="0" width="1260" height="100" fill="url(#hdr)"/><circle cx="1200" cy="-30" r="150" fill="#ffffff" opacity="0.07"/><circle cx="1030" cy="140" r="110" fill="#ffffff" opacity="0.05"/></g>
+<text x="30" y="47" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff">Compass arayüzü</text>
+<text x="30" y="74" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14.5" fill="#ffffff" opacity="0.88">Solda bağlantı ve veritabanı ağacı, sağda seçili koleksiyonun dokümanları</text>
+<rect x="1143.8" y="36.0" width="86.19999999999999" height="28" rx="14" fill="#ffffff" opacity="0.18"/><text x="1186.9" y="54.6" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.2" fill="#ffffff" text-anchor="middle">MONGODB</text>
+<rect x="0.5" y="0.5" width="1259" height="1060" rx="20" fill="none" stroke="#e2e8f0"/>
+<g transform="translate(30,130)">
+<rect x="0" y="0" width="1200" height="600" rx="10" fill="#f8fafc" filter="url(#sh)"/>
+<rect x="0" y="0" width="1200" height="600" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1" filter="url(#sh3)"/>
+<rect x="0" y="0" width="1200" height="32" rx="10" fill="#001e2b" stroke="none" stroke-width="1" filter="url(#sh3)"/>
+<rect x="0" y="22" width="1200" height="10" rx="0" fill="#001e2b" stroke="none" stroke-width="1"/>
+<text x="14" y="21" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#ffffff" font-weight="600" text-anchor="start">MongoDB Compass</text>
+<line x1="1106" y1="16.5" x2="1117" y2="16.5" stroke="#ffffff" stroke-width="1.1"/>
+<rect x="1140" y="11" width="10" height="10" rx="2" fill="none" stroke="#ffffff" stroke-width="1.1"/>
+<line x1="1176" y1="11" x2="1186" y2="21" stroke="#ffffff" stroke-width="1.1"/>
+<line x1="1186" y1="11" x2="1176" y2="21" stroke="#ffffff" stroke-width="1.1"/>
+<path d="M1060,8 C1066.3,12.5 1065.04,19.25 1060,23 C1054.96,19.25 1053.7,12.5 1060,8 z" fill="#00ed64" stroke="none" stroke-width="1.5"/>
+<line x1="1060" y1="10.25" x2="1060" y2="24.8" stroke="#00684a" stroke-width="1.1"/>
+<rect x="1" y="32" width="240" height="537" rx="0" fill="#f9fbfa" stroke="none" stroke-width="1"/>
+<line x1="241" y1="32" x2="241" y2="569" stroke="#e8edeb" stroke-width="1"/>
+<path d="M21,46 C28.56,51.4 27.048000000000002,59.5 21,64 C14.952,59.5 13.440000000000001,51.4 21,46 z" fill="#00ed64" stroke="none" stroke-width="1.5"/>
+<line x1="21" y1="48.7" x2="21" y2="66.16" stroke="#00684a" stroke-width="1.1"/>
+<text x="35" y="61" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#001e2b" font-weight="700" text-anchor="start">Compass</text>
+<text x="19" y="90" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#3d4f58" font-weight="normal" text-anchor="start">My Queries</text>
+<text x="19" y="114" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#3d4f58" font-weight="normal" text-anchor="start">Data Modeling</text>
+<line x1="13" y1="130" x2="229" y2="130" stroke="#e8edeb" stroke-width="1"/>
+<text x="19" y="152" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#5c6c75" font-weight="700" text-anchor="start">CONNECTIONS (1)</text>
+<text x="213" y="153" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#3d4f58" font-weight="700" text-anchor="start">+</text>
+<rect x="13" y="164" width="216" height="26" rx="6" fill="#ffffff" stroke="#c1c7c6" stroke-width="1" filter="url(#sh3)"/>
+<text x="23" y="181" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#889397" font-weight="normal" text-anchor="start">Search connections</text>
+<path d="M15,206 L23,206 L19,211 z" fill="#5c6c75" stroke="none" stroke-width="1.5"/>
+<circle cx="33" cy="209" r="4.5" fill="#00a35c" stroke="none" stroke-width="1"/>
+<text x="45" y="214" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1c2d38" font-weight="600" text-anchor="start">localhost:27017</text>
+<path d="M32,228 L37,232.5 L32,237 z" fill="#5c6c75" stroke="none" stroke-width="1.5"/>
+<rect x="44" y="228" width="11" height="9" rx="0" fill="#889397" stroke="none" stroke-width="1"/>
+<ellipse cx="49.5" cy="237" rx="5.5" ry="2.5" fill="#889397"/>
+<ellipse cx="49.5" cy="228" rx="5.5" ry="2.5" fill="#f7d08a" stroke="#889397" stroke-width="0.8"/>
+<text x="61" y="239" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1c2d38" font-weight="normal" text-anchor="start">admin</text>
+<path d="M32,253 L37,257.5 L32,262 z" fill="#5c6c75" stroke="none" stroke-width="1.5"/>
+<rect x="44" y="253" width="11" height="9" rx="0" fill="#889397" stroke="none" stroke-width="1"/>
+<ellipse cx="49.5" cy="262" rx="5.5" ry="2.5" fill="#889397"/>
+<ellipse cx="49.5" cy="253" rx="5.5" ry="2.5" fill="#f7d08a" stroke="#889397" stroke-width="0.8"/>
+<text x="61" y="264" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1c2d38" font-weight="normal" text-anchor="start">config</text>
+<path d="M32,278 L37,282.5 L32,287 z" fill="#5c6c75" stroke="none" stroke-width="1.5"/>
+<rect x="44" y="278" width="11" height="9" rx="0" fill="#889397" stroke="none" stroke-width="1"/>
+<ellipse cx="49.5" cy="287" rx="5.5" ry="2.5" fill="#889397"/>
+<ellipse cx="49.5" cy="278" rx="5.5" ry="2.5" fill="#f7d08a" stroke="#889397" stroke-width="0.8"/>
+<text x="61" y="289" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1c2d38" font-weight="normal" text-anchor="start">local</text>
+<path d="M31,306 L39,306 L35,311 z" fill="#5c6c75" stroke="none" stroke-width="1.5"/>
+<rect x="44" y="303" width="11" height="9" rx="0" fill="#889397" stroke="none" stroke-width="1"/>
+<ellipse cx="49.5" cy="312" rx="5.5" ry="2.5" fill="#889397"/>
+<ellipse cx="49.5" cy="303" rx="5.5" ry="2.5" fill="#f7d08a" stroke="#889397" stroke-width="0.8"/>
+<text x="61" y="314" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1c2d38" font-weight="normal" text-anchor="start">magazadb</text>
+<rect x="60" y="327" width="11" height="12" rx="2" fill="none" stroke="#889397" stroke-width="1.3"/>
+<line x1="60" y1="331" x2="71" y2="331" stroke="#889397" stroke-width="1"/>
+<text x="77" y="339" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1c2d38" font-weight="normal" text-anchor="start">kargo</text>
+<rect x="60" y="352" width="11" height="12" rx="2" fill="none" stroke="#889397" stroke-width="1.3"/>
+<line x1="60" y1="356" x2="71" y2="356" stroke="#889397" stroke-width="1"/>
+<text x="77" y="364" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1c2d38" font-weight="normal" text-anchor="start">kategoriler</text>
+<rect x="60" y="377" width="11" height="12" rx="2" fill="none" stroke="#889397" stroke-width="1.3"/>
+<line x1="60" y1="381" x2="71" y2="381" stroke="#889397" stroke-width="1"/>
+<text x="77" y="389" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1c2d38" font-weight="normal" text-anchor="start">personel</text>
+<rect x="60" y="402" width="11" height="12" rx="2" fill="none" stroke="#889397" stroke-width="1.3"/>
+<line x1="60" y1="406" x2="71" y2="406" stroke="#889397" stroke-width="1"/>
+<text x="77" y="414" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1c2d38" font-weight="normal" text-anchor="start">siparisler</text>
+<rect x="7" y="423" width="228" height="24" rx="5" fill="#e3fcf7" stroke="none" stroke-width="1"/>
+<rect x="60" y="427" width="11" height="12" rx="2" fill="none" stroke="#889397" stroke-width="1.3"/>
+<line x1="60" y1="431" x2="71" y2="431" stroke="#889397" stroke-width="1"/>
+<text x="77" y="439" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1c2d38" font-weight="600" text-anchor="start">urunler</text>
+<rect x="242" y="32" width="957" height="34" rx="0" fill="#f9fbfa" stroke="none" stroke-width="1"/>
+<line x1="242" y1="66" x2="1199" y2="66" stroke="#e8edeb" stroke-width="1"/>
+<rect x="250" y="38" width="150" height="28" rx="6" fill="#ffffff" stroke="#e8edeb" stroke-width="1" filter="url(#sh3)"/>
+<rect x="250" y="38" width="150" height="3" rx="1.5" fill="#00a35c" stroke="none" stroke-width="1"/>
+<text x="262" y="57" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1c2d38" font-weight="600" text-anchor="start">urunler</text>
+<text x="384" y="57" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#889397" font-weight="normal" text-anchor="start">×</text>
+<text x="417" y="57" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#889397" font-weight="normal" text-anchor="start">+</text>
+<text x="262" y="92" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#5c6c75" font-weight="normal" text-anchor="start">localhost:27017  ›  magazadb  ›  </text>
+<text x="462" y="92" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1c2d38" font-weight="700" text-anchor="start">urunler</text>
+<text x="262" y="130" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#00684a" font-weight="700" text-anchor="start">Documents</text>
+<rect x="334.4" y="118" width="24" height="16" rx="8" fill="#e8edeb" stroke="none" stroke-width="1"/>
+<text x="346.4" y="130" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#3d4f58" font-weight="normal" text-anchor="middle">13</text>
+<rect x="258" y="140" width="102.39999999999999" height="3" rx="1.5" fill="#00a35c" stroke="none" stroke-width="1"/>
+<text x="386.4" y="130" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#3d4f58" font-weight="normal" text-anchor="start">Aggregations</text>
+<text x="513.5999999999999" y="130" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#3d4f58" font-weight="normal" text-anchor="start">Schema</text>
+<text x="595.1999999999999" y="130" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#3d4f58" font-weight="normal" text-anchor="start">Indexes</text>
+<rect x="652.4" y="118" width="24" height="16" rx="8" fill="#e8edeb" stroke="none" stroke-width="1"/>
+<text x="664.4" y="130" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="10.5" fill="#3d4f58" font-weight="normal" text-anchor="middle">1</text>
+<text x="704.3999999999999" y="130" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#3d4f58" font-weight="normal" text-anchor="start">Validation</text>
+<line x1="242" y1="143" x2="1199" y2="143" stroke="#e8edeb" stroke-width="1"/>
+<rect x="262" y="158" width="657" height="34" rx="6" fill="#ffffff" stroke="#889397" stroke-width="1" filter="url(#sh3)"/>
+<text x="274" y="180" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#5c6c75" font-weight="700" text-anchor="start">Filter</text>
+<text x="328" y="180" font-family="'Cascadia Mono', Consolas, 'Courier New', monospace" font-size="13" xml:space="preserve" style="white-space:pre"><tspan fill="#0f172a">{</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#1d4ed8">fiyat</tspan><tspan fill="#0f172a">:</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#0f172a">{</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#9333ea">$gt</tspan><tspan fill="#0f172a">:</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#047857">100</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#0f172a">}</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#0f172a">}</tspan></text>
+<rect x="929" y="161" width="70" height="28" rx="6" fill="#ffffff" stroke="#c1c7c6" stroke-width="1"/>
+<text x="964.0" y="179.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1c2d38" font-weight="600" text-anchor="middle">Explain</text>
+<rect x="1005" y="161" width="58" height="28" rx="6" fill="#ffffff" stroke="#c1c7c6" stroke-width="1"/>
+<text x="1034.0" y="179.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1c2d38" font-weight="600" text-anchor="middle">Reset</text>
+<rect x="1069" y="161" width="52" height="28" rx="6" fill="#00684a" stroke="#00684a" stroke-width="1"/>
+<text x="1095.0" y="179.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#ffffff" font-weight="600" text-anchor="middle">Find</text>
+<text x="1129" y="180" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#3d4f58" font-weight="normal" text-anchor="start">Options ▸</text>
+<rect x="262" y="206" width="104" height="28" rx="6" fill="#00684a" stroke="#00684a" stroke-width="1" filter="url(#sh3)"/>
+<text x="314.0" y="224.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#ffffff" font-weight="600" text-anchor="middle">ADD DATA  ▾</text>
+<rect x="374" y="206" width="120" height="28" rx="6" fill="#ffffff" stroke="#c1c7c6" stroke-width="1" filter="url(#sh3)"/>
+<text x="434.0" y="224.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#1c2d38" font-weight="600" text-anchor="middle">EXPORT DATA  ▾</text>
+<rect x="502" y="206" width="76" height="28" rx="6" fill="#ffffff" stroke="#c1c7c6" stroke-width="1"/>
+<text x="540.0" y="224.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#1c2d38" font-weight="600" text-anchor="middle">UPDATE</text>
+<rect x="586" y="206" width="70" height="28" rx="6" fill="#ffffff" stroke="#c1c7c6" stroke-width="1"/>
+<text x="621.0" y="224.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" fill="#1c2d38" font-weight="600" text-anchor="middle">DELETE</text>
+<text x="989" y="225" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#3d4f58" font-weight="normal" text-anchor="start">1 – 5 of 5</text>
+<rect x="1079" y="207" width="30" height="26" rx="4" fill="#e3fcf7" stroke="#c1c7c6" stroke-width="1"/>
+<text x="1094" y="225" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1c2d38" font-weight="700" text-anchor="middle">≡</text>
+<rect x="1111" y="207" width="30" height="26" rx="4" fill="#ffffff" stroke="#c1c7c6" stroke-width="1"/>
+<text x="1126" y="225" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1c2d38" font-weight="700" text-anchor="middle">{}</text>
+<rect x="1143" y="207" width="30" height="26" rx="4" fill="#ffffff" stroke="#c1c7c6" stroke-width="1"/>
+<text x="1158" y="225" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#1c2d38" font-weight="700" text-anchor="middle">▦</text>
+<rect x="262" y="248" width="917" height="128" rx="8" fill="#ffffff" stroke="#e8edeb" stroke-width="1" filter="url(#sh3)"/>
+<text x="282" y="272" font-family="'Cascadia Mono', Consolas, 'Courier New', monospace" font-size="12.5" xml:space="preserve" style="white-space:pre"><tspan fill="#1d4ed8">_id</tspan><tspan fill="#0f172a">:</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#047857">6</tspan></text>
+<text x="282" y="291" font-family="'Cascadia Mono', Consolas, 'Courier New', monospace" font-size="12.5" xml:space="preserve" style="white-space:pre"><tspan fill="#1d4ed8">ad</tspan><tspan fill="#0f172a">:</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#b45309">&quot;Peynir&quot;</tspan></text>
+<text x="282" y="310" font-family="'Cascadia Mono', Consolas, 'Courier New', monospace" font-size="12.5" xml:space="preserve" style="white-space:pre"><tspan fill="#1d4ed8">kategori_id</tspan><tspan fill="#0f172a">:</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#047857">3</tspan></text>
+<text x="282" y="329" font-family="'Cascadia Mono', Consolas, 'Courier New', monospace" font-size="12.5" xml:space="preserve" style="white-space:pre"><tspan fill="#1d4ed8">fiyat</tspan><tspan fill="#0f172a">:</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#047857">180</tspan></text>
+<text x="282" y="348" font-family="'Cascadia Mono', Consolas, 'Courier New', monospace" font-size="12.5" xml:space="preserve" style="white-space:pre"><tspan fill="#1d4ed8">stok</tspan><tspan fill="#0f172a">:</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#047857">40</tspan></text>
+<text x="282" y="367" font-family="'Cascadia Mono', Consolas, 'Courier New', monospace" font-size="12.5" xml:space="preserve" style="white-space:pre"><tspan fill="#1d4ed8">etiketler</tspan><tspan fill="#0f172a">:</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#0f172a">Array</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#0f172a">(</tspan><tspan fill="#047857">2</tspan><tspan fill="#0f172a">)</tspan></text>
+<rect x="262" y="384" width="917" height="109" rx="8" fill="#ffffff" stroke="#e8edeb" stroke-width="1" filter="url(#sh3)"/>
+<text x="282" y="408" font-family="'Cascadia Mono', Consolas, 'Courier New', monospace" font-size="12.5" xml:space="preserve" style="white-space:pre"><tspan fill="#1d4ed8">_id</tspan><tspan fill="#0f172a">:</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#047857">7</tspan></text>
+<text x="282" y="427" font-family="'Cascadia Mono', Consolas, 'Courier New', monospace" font-size="12.5" xml:space="preserve" style="white-space:pre"><tspan fill="#1d4ed8">ad</tspan><tspan fill="#0f172a">:</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#b45309">&quot;Deterjan&quot;</tspan></text>
+<text x="282" y="446" font-family="'Cascadia Mono', Consolas, 'Courier New', monospace" font-size="12.5" xml:space="preserve" style="white-space:pre"><tspan fill="#1d4ed8">kategori_id</tspan><tspan fill="#0f172a">:</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#047857">4</tspan></text>
+<text x="282" y="465" font-family="'Cascadia Mono', Consolas, 'Courier New', monospace" font-size="12.5" xml:space="preserve" style="white-space:pre"><tspan fill="#1d4ed8">fiyat</tspan><tspan fill="#0f172a">:</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#047857">250</tspan></text>
+<text x="282" y="484" font-family="'Cascadia Mono', Consolas, 'Courier New', monospace" font-size="12.5" xml:space="preserve" style="white-space:pre"><tspan fill="#1d4ed8">stok</tspan><tspan fill="#0f172a">:</tspan><tspan fill="#0f172a"> </tspan><tspan fill="#047857">25</tspan></text>
+<rect x="1" y="569" width="1198" height="30" rx="0" fill="#1c2d38" stroke="none" stroke-width="1"/>
+<text x="17" y="589" font-family="'Cascadia Mono', Consolas, 'Courier New', monospace" font-size="12.5" fill="#e3fcf7" font-weight="700" text-anchor="start">&gt;_MONGOSH</text>
+<path d="M1173,587 L1179,581 L1185,587" fill="none" stroke="#e3fcf7" stroke-width="1.5"/>
+<rect x="4" y="196" width="234" height="258" rx="7" fill="none" stroke="#7c3aed" stroke-width="2.2"/>
+<circle cx="254" cy="325.0" r="14" fill="#fff" filter="url(#sh2)"/>
+<circle cx="254" cy="325.0" r="12" fill="#7c3aed" stroke="none" stroke-width="1"/>
+<text x="254" y="329.6" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#fff" font-weight="700" text-anchor="middle">1</text>
+<rect x="254" y="112" width="548.3999999999999" height="32" rx="7" fill="#7c3aed" stroke="none" stroke-width="1" opacity="0.06"/>
+<rect x="254" y="112" width="548.3999999999999" height="32" rx="7" fill="none" stroke="#7c3aed" stroke-width="2.2"/>
+<circle cx="802.3999999999999" cy="112" r="14" fill="#fff" filter="url(#sh2)"/>
+<circle cx="802.3999999999999" cy="112" r="12" fill="#7c3aed" stroke="none" stroke-width="1"/>
+<text x="802.3999999999999" y="116.6" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#fff" font-weight="700" text-anchor="middle">2</text>
+<rect x="258" y="154" width="673" height="42" rx="7" fill="#7c3aed" stroke="none" stroke-width="1" opacity="0.06"/>
+<rect x="258" y="154" width="673" height="42" rx="7" fill="none" stroke="#7c3aed" stroke-width="2.2"/>
+<circle cx="258" cy="154" r="14" fill="#fff" filter="url(#sh2)"/>
+<circle cx="258" cy="154" r="12" fill="#7c3aed" stroke="none" stroke-width="1"/>
+<text x="258" y="158.6" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#fff" font-weight="700" text-anchor="middle">3</text>
+<rect x="1065" y="157" width="60" height="34" rx="7" fill="#7c3aed" stroke="none" stroke-width="1" opacity="0.06"/>
+<rect x="1065" y="157" width="60" height="34" rx="7" fill="none" stroke="#7c3aed" stroke-width="2.2"/>
+<circle cx="1125" cy="157" r="14" fill="#fff" filter="url(#sh2)"/>
+<circle cx="1125" cy="157" r="12" fill="#7c3aed" stroke="none" stroke-width="1"/>
+<text x="1125" y="161.6" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#fff" font-weight="700" text-anchor="middle">4</text>
+<rect x="258" y="202" width="112" height="36" rx="7" fill="#7c3aed" stroke="none" stroke-width="1" opacity="0.06"/>
+<rect x="258" y="202" width="112" height="36" rx="7" fill="none" stroke="#7c3aed" stroke-width="2.2"/>
+<circle cx="258" cy="238" r="14" fill="#fff" filter="url(#sh2)"/>
+<circle cx="258" cy="238" r="12" fill="#7c3aed" stroke="none" stroke-width="1"/>
+<text x="258" y="242.6" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#fff" font-weight="700" text-anchor="middle">5</text>
+<rect x="1075" y="203" width="104" height="34" rx="7" fill="#7c3aed" stroke="none" stroke-width="1" opacity="0.06"/>
+<rect x="1075" y="203" width="104" height="34" rx="7" fill="none" stroke="#7c3aed" stroke-width="2.2"/>
+<circle cx="1179" cy="203" r="14" fill="#fff" filter="url(#sh2)"/>
+<circle cx="1179" cy="203" r="12" fill="#7c3aed" stroke="none" stroke-width="1"/>
+<text x="1179" y="207.6" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#fff" font-weight="700" text-anchor="middle">6</text>
+<rect x="258" y="244" width="925" height="292" rx="7" fill="none" stroke="#7c3aed" stroke-width="2.2"/>
+<circle cx="1199" cy="390.0" r="14" fill="#fff" filter="url(#sh2)"/>
+<circle cx="1199" cy="390.0" r="12" fill="#7c3aed" stroke="none" stroke-width="1"/>
+<text x="1199" y="394.6" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#fff" font-weight="700" text-anchor="middle">7</text>
+<rect x="4" y="567" width="120" height="30" rx="7" fill="#7c3aed" stroke="none" stroke-width="1" opacity="0.06"/>
+<rect x="4" y="567" width="120" height="30" rx="7" fill="none" stroke="#7c3aed" stroke-width="2.2"/>
+<circle cx="124" cy="567" r="14" fill="#fff" filter="url(#sh2)"/>
+<circle cx="124" cy="567" r="12" fill="#7c3aed" stroke="none" stroke-width="1"/>
+<text x="124" y="571.6" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" fill="#fff" font-weight="700" text-anchor="middle">8</text>
+<rect x="0" y="612" width="4" height="17" rx="2" fill="#7c3aed" stroke="none" stroke-width="1"/>
+<text x="12" y="625" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#1f2937" font-weight="700" text-anchor="start">Numaraların anlamı</text>
+<rect x="0" y="641" width="578" height="53.0" rx="12" fill="#ffffff" stroke="#e8ecf2" stroke-width="1" filter="url(#sh3)"/>
+<circle cx="22" cy="660" r="11" fill="#7c3aed" stroke="none" stroke-width="1"/>
+<text x="22" y="664.4" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#fff" font-weight="700" text-anchor="middle">1</text>
+<text x="44" y="665.0" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155" font-weight="normal" text-anchor="start">Sol ağaç: Bağlantı &gt; veritabanları &gt; koleksiyonlar. Koleksiyona tıklayınca</text>
+<text x="44" y="683.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155" font-weight="normal" text-anchor="start">sağda açılır.</text>
+<rect x="590" y="641" width="578" height="53.0" rx="12" fill="#ffffff" stroke="#e8ecf2" stroke-width="1" filter="url(#sh3)"/>
+<circle cx="612" cy="660" r="11" fill="#7c3aed" stroke="none" stroke-width="1"/>
+<text x="612" y="664.4" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#fff" font-weight="700" text-anchor="middle">2</text>
+<text x="634" y="665.0" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155" font-weight="normal" text-anchor="start">Sekmeler: Documents (dokümanlar), Aggregations (pipeline), Schema (alan</text>
+<text x="634" y="683.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155" font-weight="normal" text-anchor="start">analizi), Indexes, Validation (kurallar).</text>
+<rect x="0" y="704.0" width="578" height="53.0" rx="12" fill="#ffffff" stroke="#e8ecf2" stroke-width="1" filter="url(#sh3)"/>
+<circle cx="22" cy="723.0" r="11" fill="#7c3aed" stroke="none" stroke-width="1"/>
+<text x="22" y="727.4" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#fff" font-weight="700" text-anchor="middle">3</text>
+<text x="44" y="728.0" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155" font-weight="normal" text-anchor="start">Filter: find() içine yazılan sorgu buraya yazılır. Örnek: { fiyat: { $gt: 100</text>
+<text x="44" y="746.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155" font-weight="normal" text-anchor="start">} }</text>
+<rect x="590" y="704.0" width="578" height="53.0" rx="12" fill="#ffffff" stroke="#e8ecf2" stroke-width="1" filter="url(#sh3)"/>
+<circle cx="612" cy="723.0" r="11" fill="#7c3aed" stroke="none" stroke-width="1"/>
+<text x="612" y="727.4" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#fff" font-weight="700" text-anchor="middle">4</text>
+<text x="634" y="728.0" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155" font-weight="normal" text-anchor="start">Find: Filtreyi çalıştırır. Reset filtreyi temizler. Explain index</text>
+<text x="634" y="746.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155" font-weight="normal" text-anchor="start">kullanılıyor mu gösterir.</text>
+<rect x="0" y="767.0" width="578" height="53.0" rx="12" fill="#ffffff" stroke="#e8ecf2" stroke-width="1" filter="url(#sh3)"/>
+<circle cx="22" cy="786.0" r="11" fill="#7c3aed" stroke="none" stroke-width="1"/>
+<text x="22" y="790.4" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#fff" font-weight="700" text-anchor="middle">5</text>
+<text x="44" y="791.0" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155" font-weight="normal" text-anchor="start">ADD DATA: Insert document (elle doküman ekle) veya Import JSON or CSV file</text>
+<text x="44" y="809.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155" font-weight="normal" text-anchor="start">(dosyadan yükle).</text>
+<rect x="590" y="767.0" width="578" height="53.0" rx="12" fill="#ffffff" stroke="#e8ecf2" stroke-width="1" filter="url(#sh3)"/>
+<circle cx="612" cy="786.0" r="11" fill="#7c3aed" stroke="none" stroke-width="1"/>
+<text x="612" y="790.4" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#fff" font-weight="700" text-anchor="middle">6</text>
+<text x="634" y="791.0" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155" font-weight="normal" text-anchor="start">Görünüm: Liste, JSON ve tablo görünümü arasında geçiş yapar.</text>
+<rect x="0" y="830.0" width="578" height="53.0" rx="12" fill="#ffffff" stroke="#e8ecf2" stroke-width="1" filter="url(#sh3)"/>
+<circle cx="22" cy="849.0" r="11" fill="#7c3aed" stroke="none" stroke-width="1"/>
+<text x="22" y="853.4" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#fff" font-weight="700" text-anchor="middle">7</text>
+<text x="44" y="854.0" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155" font-weight="normal" text-anchor="start">Dokümanlar: Üzerine gelince düzenle (kalem), kopyala, çoğalt ve sil düğmeleri</text>
+<text x="44" y="872.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155" font-weight="normal" text-anchor="start">çıkar.</text>
+<rect x="590" y="830.0" width="578" height="53.0" rx="12" fill="#ffffff" stroke="#e8ecf2" stroke-width="1" filter="url(#sh3)"/>
+<circle cx="612" cy="849.0" r="11" fill="#7c3aed" stroke="none" stroke-width="1"/>
+<text x="612" y="853.4" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#fff" font-weight="700" text-anchor="middle">8</text>
+<text x="634" y="854.0" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155" font-weight="normal" text-anchor="start">&gt;_MONGOSH: Compass&#x27;ın içindeki komut satırı. Tıklayınca açılır, burada</text>
+<text x="634" y="872.5" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13.5" fill="#334155" font-weight="normal" text-anchor="start">mongosh komutları yazılır.</text>
+</g>
+</svg>
